@@ -16,8 +16,8 @@ Never click on the link directly, always type it out in the search bar yourself.
 	
 	
 ·Typosquatting:
-A type of URL hijacking - https://professormessor.com -> messor instead of messer
-Prepending - https://pprofessormesser.com -> extra p at the start
+- A type of URL hijacking - https://professormessor.com -> messor instead of messer
+- Prepending - https://pprofessormesser.com -> extra p at the start
 
 · Pretexting:
 Lying to get your information - like "Hi we are calling from so and so regarding your credit card service/bank account."
@@ -25,12 +25,13 @@ Lying to get your information - like "Hi we are calling from so and so regarding
   
 -Attacker attacks one person at a time.
 
-• Vishing (Voice phishing):
+
+*• Vishing (Voice phishing):*
 
 -Over the phone or voicemail, caller ID spoofing
 	-Fake security checks/bank updates
 
-• Smishing (SMS phishing)
+*• Smishing (SMS phishing)*
 	-Have a link to get you to give up your info.
 
 
@@ -38,7 +39,7 @@ Lying to get your information - like "Hi we are calling from so and so regarding
 
 - Targeting phishing attack, going after a very specific person/group of people
 
-Reconnaissance:
+**Reconnaissance:**
 - Gather information on the victim, prior to performing the phishing attack
 
 Background info:
@@ -63,7 +64,7 @@ Background info:
 	-When an entire domain name system server or a website is taken over.
 -People visiting the website or the DNS will be redirected to a bogus site of the attacker, even though they are typing the correct address -> DNS poisoned.
 	
-· Pharming + Phishing:
+*· Pharming + Phishing:*
 	-Redirecting a large number of people + collecting their credentials on a bogus website.
 	
 · Difficult for the user, as well as the anti-malware/anti-virus software, to identify such an attack, as everything looks good.
@@ -104,7 +105,7 @@ eg: Vice-president of a department, requiring some urgent changes
 
 
 · Eliciting Information:
-	- Extracting the information from the victim like phone number, email addresses, etc. and the victim does not even realise it.
+	- Extracting the information from the victim, like phone number, email addresses, etc., and the victim does not even realise it.
 	- Commonly happens through vishing (phone calls)
 	- Attackers use very common, well-documented psychological techniques to put people at ease.
 
